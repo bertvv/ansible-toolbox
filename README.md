@@ -1,5 +1,7 @@
 # Ansible toolbox
 
+> **Notice:** I'm archiving this repo as I haven't used these scripts in years and they are probably deprecated.
+
 A collection of scripts to be used in conjunction with [`ansible-skeleton`](https://github.com/bertvv/ansible-skeleton) and [`ansible-role-skeleton`](https://github.com/bertvv/ansible-role-skeleton).
 
 ## Installation
